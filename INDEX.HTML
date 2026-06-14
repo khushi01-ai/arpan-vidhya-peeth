@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arpan Vidyapeeth</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+    <h2>ARPAN VIDYAPEETH</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#teachers">Teachers</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Admissions Open 2026-27</h1>
+    <p>Nursery to Class 10 • All Subjects</p>
+    <button onclick="scrollToForm()">Book Free Demo</button>
+</section>
+
+<section class="features">
+    <div class="feature">Strong Basics</div>
+    <div class="feature">Small Batches</div>
+    <div class="feature">Regular Tests</div>
+    <div class="feature">Personal Attention</div>
+</section>
+
+<section id="courses">
+    <h2>Our Courses</h2>
+    <div class="grid">
+
+        <div class="glass">Nursery - Class 5</div>
+        <div class="glass">Class 6 - 8</div>
+        <div class="glass">Class 9 - 10</div>
+
+    </div>
+</section>
+
+<section id="teachers">
+    <h2>Our Experts</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Arpit Katiyar</h3>
+            <p>Director</p>
+            <p>Polytechnic (Maths)</p>
+            <p>D.El.Ed | B.Ed</p>
+            <p>Expert in Concept Clarity</p>
+        </div>
+
+        <div class="card">
+            <h3>Nagendra Singh</h3>
+            <p>Managing Director</p>
+            <p>D.El.Ed (BTC)</p>
+            <p>Student Development Expert</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="results">
+    <h2>Our Results</h2>
+    <div class="grid">
+        <div class="stat">100+ Students Improved</div>
+        <div class="stat">95%+ Above 80%</div>
+        <div class="stat">Consistent Results</div>
+    </div>
+</section>
+
+<section id="admission">
+    <h2>Admission Form</h2>
+
+    <form onsubmit="submitForm(event)">
+        <input type="text" placeholder="Student Name" required>
+        <input type="text" placeholder="Class" required>
+        <input type="number" placeholder="Phone Number" required>
+        <button type="submit">Apply Now</button>
+    </form>
+
+    <p id="msg"></p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>📞 7310119576</p>
+    <p>📍 Near Vinayak Bakery, Tatyatope Nagar, Kanpur</p>
+</section>
+
+<a href="https://wa.me/917310119576" class="whatsapp">💬</a>
+<a href="tel:7310119576" class="call">📞</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>
